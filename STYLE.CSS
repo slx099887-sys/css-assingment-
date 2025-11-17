@@ -1,0 +1,44 @@
+* {
+    text-align: center;
+}
+
+fieldset {
+    height: 500px;
+    width: 97%;
+    border-radius: 2%;
+    border-width: 0.5em;
+    border-style: ridge;
+}
+
+
+
+p {
+    height: 0px;
+}
+
+h2 {
+    height: 1px;
+}
+
+h3 {
+    height: 8px;
+}
+
+hr {
+    width: 700px;
+}
+
+li {
+    display: inline-block;
+    width: 130px;
+}
+
+div {
+    display: inline-block;
+    width: 270px;
+}
+
+img {
+    width: 300px;
+    height: 200px;
+}
